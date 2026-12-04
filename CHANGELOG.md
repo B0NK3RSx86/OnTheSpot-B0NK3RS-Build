@@ -56,7 +56,7 @@ Korrektur, daher 2.5.1.
 - Windows-Emulation: Update von 2.5.0 auf 2.5.1 über „Update from file“, Ordner-Version und Einzeldatei (die Einzeldatei heißt danach `OnTheSpot-B0NK3RS-Build-2.5.1.exe`).
 - Mac-Zips als normaler Benutzer entpackt: Zugriffsrechte stimmen, alle Programmmodule werden gefunden, Version 2.5.1.
 - Keine neuen Testfehler.
-- Das Online-Update von 2.5.0 auf 2.5.1 wird geprüft, sobald das Release online ist.
+- **Online-Update mit dem echten GitHub-Release** (Windows-Emulation): 2.5.0 findet 2.5.1, lädt die passende Zip, prüft sie und startet als 2.5.1 neu – Ordner-Version und Einzeldatei, jeweils in etwa 20 Sekunden. Alle Dateien des Releases sind mit den gelieferten identisch.
 
 ---
 
