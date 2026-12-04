@@ -1,74 +1,70 @@
 <div align="center">
 
-<div style="text-align: center;">
-  <picture>
-    <img src="assets/logos/repository_logo.png" alt="Repository Logo" width="350px">
-  </picture>
+# OnTheSpot-B0NK3RS-Build
+
+**A modified build of [OnTheSpot](https://github.com/ots-downloader/onthespot) with ready-to-run packages for Windows and macOS.**
+
 </div>
 
-[![Issues Badge][issues-shield]][issues-url]
-[![Stars Badge][stars-shield]][stars-url]
-[![Downloads Badge][downloads-shield]][downloads-url]
-[![License Badge][license-shield]][license-url]
+> [!IMPORTANT]
+> This is an **unofficial, independently maintained fork**. It is **not affiliated with, endorsed by or supported by** the developers of the original OnTheSpot project.
+> Please report problems with this build **here**, not in the original repository.
 
-   <p>
-      Welcome to OnTheSpot!
-      <br />
-      <a href="https://discord.gg/GCQwRBFPk9">Join Discord</a>
-      ·
-      <a href="https://github.com/ots-downloader/onthespot/issues/new?assignees=&labels=bug&projects=&template=bug-report.yml">Report Bug</a>
-      ·
-      <a href="https://github.com/ots-downloader/onthespot/issues/new?assignees=&labels=enhancement&projects=&template=feature_request.yml">Request Feature</a>
-   </p>
-   <br>
-</div>
+## About
 
-An easy to use music downloader written in Python. OnTheSpot has support for various music services and, unlike similar projects, downloaded files and metadata are sourced directly from the service of your choosing. The app includes a GUI, CLI, and Web UI frontend. To get started download the app [here](https://github.com/ots-downloader/onthespot/releases/latest) or run the command below.
-```bash
-python3 -m pip install git+https://github.com/ots-downloader/onthespot
-```
-For more further documentation, please see the following:
+OnTheSpot-B0NK3RS-Build is based on [ots-downloader/onthespot](https://github.com/ots-downloader/onthespot) (version 2.0.3, FastAPI backend with web interface). All credit for the original program goes to the OnTheSpot developers and contributors.
 
-1. [**Installation Guide**](docs/INSTALLATION.md)
-2. [**Basic Usage Instructions**](docs/USAGE.md)
+Main differences to the original:
 
-> [!CAUTION]
-> Currently 1 user has reported having their Spotify account locked, the account was returned to them by emailing support. This notice will be updated if any further cases come to our attention.
+- Ready-to-run packages: Windows (single file and folder version), macOS Intel and macOS Apple Silicon – no separate Python installation needed
+- Own app window, update from file with status display, Backup & Restore (settings, statistics and optional password-protected login data)
+- Online update from the releases of this repository (download with progress and SHA-256 check)
+- Own logo and colour scheme
+- Security hardening of the local server and many smaller fixes
 
-## Screenshots
-![Search](assets/images/search.png)
-![Download Queue](assets/images/download_queue.png)
-![Settings](assets/images/settings.png)
+The full list of changes, with dates, is in [CHANGELOG.md](CHANGELOG.md).
 
+## Download
 
-## Need More Help?
+Ready-to-run packages are available on the [Releases](../../releases) page. Each package contains a short guide (`Windows-Hinweise.txt` or `Anleitung - zuerst lesen.txt`).
 
-If you have any questions or run into issues while using OnTheSpot, feel free to ask for assistance by:
+## Source code
 
-- [**Opening an Issue**](https://github.com/ots-downloader/onthespot/issues)
-- [**Joining Our Discord**](https://discord.gg/GCQwRBFPk9)
+Every release includes the complete source code of that build as `OnTheSpot-B0NK3RS-Build-<version>-source.zip` (including the build scripts), so each program version can be traced back to its exact source.
 
-## Contributing
+The files in this branch are the state of the original repository at the time of the fork; the changes of this build are in the source code archives of the releases.
 
-If you encounter bugs, have suggestions, or would like to help translate the app to your native language don't hesitate to [**open an issue**](https://github.com/ots-downloader/onthespot/issues) or submit a pull request.
+## License
+
+This project is licensed under the **GNU General Public License, version 2 (GPL-2.0)**, the same license as the original OnTheSpot. The full license text is in [LICENSE](LICENSE).
+
+You may use, study, share and modify this software under the terms of the GPL-2.0. If you distribute it, in original or modified form, you must keep this license, the copyright notices and the source code available to the recipients.
+
+This program is distributed in the hope that it will be useful, but **WITHOUT ANY WARRANTY**; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+## Copyright
+
+- Original OnTheSpot: Copyright © the OnTheSpot developers and contributors – <https://github.com/ots-downloader/onthespot>
+- Modifications in this build: Copyright © 2026 B0NK3RS
+
+Copyright notices in the original files are kept unchanged. Files changed for this build are listed in [CHANGELOG.md](CHANGELOG.md).
+
+## Third-party components
+
+The ready-to-run packages bundle third-party software, each under its own license, including:
+
+- **FFmpeg** (<https://ffmpeg.org>), licensed under the GPL – source code at <https://ffmpeg.org/download.html>
+- **Python** (<https://www.python.org>), licensed under the PSF License Agreement
+- Python libraries listed in `api/pyproject.toml`, each under its own license
+
+From version 2.5.0 on, each package contains a file `THIRD-PARTY-NOTICES.txt` with the license texts of the bundled components.
+
+All trademarks, service names and logos belong to their respective owners.
 
 ## Disclaimer
 
-OnTheSpot is intended to be used in compliance with DMCA, Section 1201, for educational, private and fair use.
-OnTheSpot contributors are not responsible for any misuse of the program or source code.
+Please read [DISCLAIMER.md](DISCLAIMER.md) (from the original project). In short: OnTheSpot is intended for educational and personal use only. You are solely responsible for making sure your use complies with the laws of your country and the terms of the services you use. The software must not be used to download, copy or distribute copyrighted material without permission, or to bypass digital rights management (DRM).
 
+## Contact
 
-For further information, please see the following [**disclaimer**](DISCLAIMER.md).
-
-<!-- Issues Badge -->
-[issues-shield]: https://img.shields.io/github/issues/ots-downloader/onthespot?style=flat&label=Issues&labelColor=001224&color=1DB954
-[issues-url]: https://github.com/ots-downloader/onthespot/issues
-<!-- Stars Badge -->
-[stars-shield]: https://img.shields.io/github/stars/ots-downloader/onthespot?style=flat&label=Stars&labelColor=001224&color=1DB954
-[stars-url]: https://github.com/ots-downloader/onthespot/stargazers
-<!-- Downloads Badge -->
-[downloads-shield]: https://img.shields.io/github/downloads/ots-downloader/onthespot/total.svg?style=flat&label=Downloads&labelColor=001224&color=1DB954
-[downloads-url]: https://github.com/ots-downloader/onthespot/releases/
-<!-- License Badge -->
-[license-shield]: https://img.shields.io/github/license/ots-downloader/onthespot?style=flat&label=License&labelColor=001224&color=1DB954
-[license-url]: https://github.com/ots-downloader/onthespot/blob/main/LICENSE
+Questions or problems with this build: please open an [issue](../../issues) in this repository.
