@@ -1,4 +1,4 @@
-OnTheSpot-B0NK3RS-Build 2.5.0 für macOS (Intel, z. B. MacBook Pro mit Intel-CPU, macOS Sequoia)
+OnTheSpot-B0NK3RS-Build 2.5.1 für macOS (Intel, z. B. MacBook Pro mit Intel-CPU, macOS Sequoia)
 ==================================================================================
 Geänderte Fassung von OnTheSpot (github.com/ots-downloader/onthespot),
 Lizenz GPL-2.0 (siehe LICENSE). Downloads und Updates:
@@ -6,7 +6,7 @@ https://github.com/B0NK3RSx86/OnTheSpot-B0NK3RS-Build
 
 
 Diese Version ist für Macs mit Intel-CPU. Für Macs mit Apple-Chip (M1, M2 …)
-gibt es OnTheSpot-B0NK3RS-Build-2.5.0-macOS-AppleSilicon.zip.
+gibt es OnTheSpot-B0NK3RS-Build-2.5.1-macOS-AppleSilicon.zip.
 
 1. "OnTheSpot.app" in den Ordner "Programme" ziehen.
 
@@ -44,6 +44,14 @@ Update aus einer Datei (ab 2.2.0)
   und startet neu. Die
   bisherige Version wird als Sicherung aufbewahrt und lässt sich dort mit
   "Restore previous version" zurückholen. Schritt 2 ist dabei nicht nötig.
+
+Altes Programmsymbol nach einem Update
+- macOS merkt sich Programmsymbole. Zeigen Finder oder Dock nach einem Update
+  noch das alte Symbol, im Terminal nacheinander eingeben:
+    touch /Applications/OnTheSpot.app
+    /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f /Applications/OnTheSpot.app
+    killall Dock Finder
+  Hilft das nicht, den Mac neu starten.
 
 Sicherung und Umzug auf einen anderen Rechner (ab 2.4.0)
 - Diagnostics > "Backup & Restore": "Export settings" speichert die

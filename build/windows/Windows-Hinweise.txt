@@ -1,4 +1,4 @@
-OnTheSpot-B0NK3RS-Build 2.5.0 für Windows – Ordner-Version
+OnTheSpot-B0NK3RS-Build 2.5.1 für Windows – Ordner-Version
 ==========================================================
 Geänderte Fassung von OnTheSpot (https://github.com/ots-downloader/onthespot), Lizenz GPL-2.0 (siehe LICENSE). Downloads und Updates: https://github.com/B0NK3RSx86/OnTheSpot-B0NK3RS-Build
 
@@ -25,7 +25,7 @@ Update aus einer Datei (ab 2.2.0)
 - In OnTheSpot unter Diagnostics > "Update from file…" die Zip der neuen Version wählen, ohne sie zu entpacken (für diese Ordner-Version: OnTheSpot-B0NK3RS-Build-x.y.z-Windows-Ordner.zip).
 - OnTheSpot zeigt den Fortschritt (Dateien entpacken, beenden, tauschen, neu starten), schließt sich, tauscht die Programmdateien aus und startet neu. Das kann bei der Ordner-Version ein bis zwei Minuten dauern, weil Windows Defender jede neue Datei prüft. Die Seite lädt sich danach selbst neu.
 - Beim Tauschen öffnet sich ein kleines Fenster "OnTheSpot update", das jeden Schritt anzeigt (warten, Sicherung, installieren, starten). Bitte nicht schließen – es schließt sich von selbst, sobald OnTheSpot wieder läuft. Geht etwas schief, legt es die bisherige Version zurück und bleibt mit einer Meldung offen.
-- Wichtig: Ein Update läuft immer mit dem Update-Verfahren der Version, die gerade läuft. Wer noch 2.3.0, 2.3.1 oder die erste 2.3.2 (vom 30.11.2026) nutzt, installiert 2.5.0 einmal von Hand (OnTheSpot beenden, Zip entpacken, Programmdateien ersetzen); ab der 2.3.2 vom 01.12.2026 klappt das Update aus der Zip. Das Online-Update gibt es ab 2.5.0.
+- Wichtig: Ein Update läuft immer mit dem Update-Verfahren der Version, die gerade läuft. Wer noch 2.3.0, 2.3.1 oder die erste 2.3.2 (vom 30.11.2026) nutzt, installiert diese Version einmal von Hand (OnTheSpot beenden, Zip entpacken, Programmdateien ersetzen); ab der 2.3.2 vom 01.12.2026 klappt das Update aus der Zip. Das Online-Update gibt es ab 2.5.0.
 - Klappt etwas nicht, steht der Grund in einem roten Kasten; "Show update log" zeigt das Protokoll. Die bisherige Version wird als Sicherung aufbewahrt und lässt sich dort mit "Restore previous version" zurückholen.
 
 Sicherung und Umzug auf einen anderen Rechner (ab 2.4.0)

@@ -158,7 +158,7 @@ export default function App() {
   const [isSearching, setIsSearching] = useState(false);
   const [downloadsPaused, setDownloadsPaused] = useState(false);
   const [serverStatus, setServerStatus] = useState<"online" | "offline">("online");
-  const [serverVersion, setServerVersion] = useState("v2.5.0");
+  const [serverVersion, setServerVersion] = useState("v2.5.1");
 
   // Load initial data
   useEffect(() => {
@@ -635,7 +635,7 @@ export default function App() {
             heading={
               <div className="flex items-center gap-2.5 py-1">
                 <img
-                  src="/onthespot-64.png"
+                  src="/onthespot-64.png?v=b0nk3rs-1"
                   alt="OnTheSpot"
                   id="app-logo"
                   className="w-8 h-8 rounded-lg shadow-xs"

@@ -577,15 +577,22 @@ def _request_refusal(request: Request) -> str:
     return ""
 
 
+_REVALIDATE_SUFFIXES = (".html", ".png", ".ico", ".svg", ".webmanifest")
+
+
 @app.middleware("http")
 async def _note_client(request: Request, call_next):
     client_seen.set()
     response = await call_next(request)
     # The page itself must always be fetched fresh: after an update an old
     # cached index.html would load the previous version's scripts (until F5).
-    # The script files carry a hash in their name and can stay cached.
+    # The same goes for logos, icons and the manifest, which keep their names
+    # across versions (2.5.0: the app window kept showing the previous logo).
+    # The script files under /assets carry a hash in their name and can stay cached.
     path = request.url.path
-    if request.method == "GET" and (path == "/" or path.endswith(".html")):
+    if request.method == "GET" and (
+        path == "/" or (not path.startswith("/assets/") and path.endswith(_REVALIDATE_SUFFIXES))
+    ):
         response.headers["Cache-Control"] = "no-cache"
     return response
 

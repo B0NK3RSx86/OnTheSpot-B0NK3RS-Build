@@ -77,7 +77,7 @@ def main() -> None:
         print(f"OnTheSpot is already running on {URL} - opening browser.")
         open_ui()
         return
-    print(f"Starting OnTheSpot-B0NK3RS-Build 2.5.0 on {URL} ...")
+    print(f"Starting OnTheSpot-B0NK3RS-Build 2.5.1 on {URL} ...")
     print("Close this Terminal window to stop OnTheSpot.\n")
     if os.environ.get("ONTHESPOT_NO_BROWSER") != "1":
         threading.Thread(target=open_browser_when_ready, args=(restarted_by_update(),), daemon=True).start()

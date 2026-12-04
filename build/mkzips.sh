@@ -1,7 +1,7 @@
 #!/bin/bash
 # Release zips (+ test zips v${T}) for OnTheSpot-B0NK3RS-Build from /root/build output.
 set -e
-V=2.5.0; T=2.5.9; N=OnTheSpot-B0NK3RS-Build
+V=2.5.1; T=2.5.9; N=OnTheSpot-B0NK3RS-Build
 SRC=/home/claude/src/onthespot-2.0.3
 # Every folder must be enterable and every file readable for all users, otherwise
 # macOS cannot load the app code (2.5.0: folders with mode 0600 -> "No module named onthespot.main").
