@@ -1,0 +1,71 @@
+OnTheSpot-B0NK3RS-Build 2.5.0 für macOS (Intel, z. B. MacBook Pro mit Intel-CPU, macOS Sequoia)
+==================================================================================
+Geänderte Fassung von OnTheSpot (github.com/ots-downloader/onthespot),
+Lizenz GPL-2.0 (siehe LICENSE). Downloads und Updates:
+https://github.com/B0NK3RSx86/OnTheSpot-B0NK3RS-Build
+
+
+Diese Version ist für Macs mit Intel-CPU. Für Macs mit Apple-Chip (M1, M2 …)
+gibt es OnTheSpot-B0NK3RS-Build-2.5.0-macOS-AppleSilicon.zip.
+
+1. "OnTheSpot.app" in den Ordner "Programme" ziehen.
+
+2. Einmalig die Download-Sperre von macOS entfernen. Die App ist nicht bei
+   Apple signiert, deshalb blockiert macOS sie sonst. Terminal öffnen
+   (Programme > Dienstprogramme > Terminal), diese Zeile einfügen und mit
+   Enter bestätigen:
+
+       xattr -cr /Applications/OnTheSpot.app
+
+3. OnTheSpot.app per Doppelklick starten. Es öffnet sich ein Terminal-Fenster
+   mit dem Protokoll und kurz darauf OnTheSpot in einem eigenen Fenster.
+   Das eigene Fenster braucht Google Chrome, Microsoft Edge oder Brave; ist
+   keiner davon installiert (nur Safari), öffnet sich ein normaler Tab.
+   Abschalten: Settings > General & Workers > "Open in App Window".
+
+   Beenden über "Quit" oben rechts in OnTheSpot: Terminal-Fenster und
+   OnTheSpot-Fenster schließen sich beide. Fragt macOS dabei einmalig, ob
+   "Terminal" gesteuert werden darf, mit "OK" bestätigen – sonst bleibt nur
+   das Terminal-Fenster offen. Auch das Schließen des Terminal-Fensters
+   beendet OnTheSpot samt Fenster.
+
+Online-Update (ab 2.5.0)
+- Diagnostics > "OnTheSpot-B0NK3RS-Build updates": "Check for updates" sucht
+  im GitHub-Repository B0NK3RSx86/OnTheSpot-B0NK3RS-Build nach einer neuen
+  Version (automatisch auch kurz nach dem Start; abschaltbar unter Settings >
+  General & Workers).
+- "Download & install" lädt die passende Zip mit Fortschrittsanzeige, prüft
+  sie (Größe und Prüfsumme) und installiert sie wie "Update from file".
+
+Update aus einer Datei (ab 2.2.0)
+- In OnTheSpot unter Diagnostics > "Update from file…" die Zip der neuen
+  Version wählen (OnTheSpot-B0NK3RS-Build-x.y.z-macOS-Intel.zip, nicht entpacken).
+- OnTheSpot zeigt den Fortschritt, schließt sich, tauscht OnTheSpot.app aus
+  und startet neu. Die
+  bisherige Version wird als Sicherung aufbewahrt und lässt sich dort mit
+  "Restore previous version" zurückholen. Schritt 2 ist dabei nicht nötig.
+
+Sicherung und Umzug auf einen anderen Rechner (ab 2.4.0)
+- Diagnostics > "Backup & Restore": "Export settings" speichert die
+  Einstellungen und Download-Profile, "Export backup" zusätzlich die
+  Download-Statistik. "Import settings" / "Import backup" liest sie wieder ein.
+- Die Dateien funktionieren unter macOS und Windows. Ordner, die es auf dem
+  anderen Rechner nicht gibt, behalten dort ihren bisherigen Wert; die
+  Meldung nach dem Import nennt sie.
+- Mit dem Häkchen "Include login data (password protected)" kommen auch die
+  Konten mit – verschlüsselt mit einem Passwort (mindestens 10 Zeichen), das
+  du beim Export wählst. Datei sicher aufbewahren; das Passwort lässt sich
+  nicht wiederherstellen. Manche Dienste verlangen auf einem anderen Rechner
+  trotzdem eine neue Anmeldung.
+
+Hinweise
+- Einstellungen und Konten liegen in ~/.config/onthespot
+- Musik wird standardmäßig in ~/Music/OnTheSpot gespeichert
+- ffmpeg ist bereits enthalten.
+- Zeigt OnTheSpot oben den gelben Hinweis "runs from a read-only copy", wurde
+  Schritt 1 oder 2 übersprungen: macOS startet die App dann aus einer
+  schreibgeschützten Kopie, und Updates sind nicht möglich. Die Schritte
+  stehen im Hinweis, der Befehl lässt sich dort kopieren.
+- Falls macOS beim ersten Start trotzdem meldet, die App könne nicht geöffnet
+  werden: Systemeinstellungen > Datenschutz & Sicherheit > ganz unten
+  "Dennoch öffnen" klicken.

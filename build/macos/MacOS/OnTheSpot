@@ -1,0 +1,9 @@
+#!/bin/bash
+# App entry point: start the server in a Terminal window (shows the log and
+# stops OnTheSpot when closed). If it is already running, just open the UI.
+R="$(cd "$(dirname "$0")/../Resources" && pwd)"
+if /usr/bin/nc -z -G 1 127.0.0.1 6767 >/dev/null 2>&1; then
+  /usr/bin/open "http://127.0.0.1:6767"
+  exit 0
+fi
+/usr/bin/open -a Terminal "$R/OnTheSpot.command"

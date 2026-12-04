@@ -1,0 +1,36 @@
+OnTheSpot-B0NK3RS-Build 2.5.0 für Windows – Ordner-Version
+==========================================================
+Geänderte Fassung von OnTheSpot (https://github.com/ots-downloader/onthespot), Lizenz GPL-2.0 (siehe LICENSE). Downloads und Updates: https://github.com/B0NK3RSx86/OnTheSpot-B0NK3RS-Build
+
+Starten
+- Den ganzen Ordner "OnTheSpot" an einen festen Ort entpacken (z. B. C:\Programme\OnTheSpot oder in Dokumente).
+- OnTheSpot.exe im Ordner doppelklicken. Der Ordner "_internal" muss daneben liegen bleiben.
+- OnTheSpot öffnet sich in einem eigenen Fenster (Microsoft Edge ohne Adressleiste – Edge ist auf jedem Windows 10/11 vorhanden; dein normaler Browser bleibt unberührt). Abschalten: Settings > General & Workers > "Open in App Window" – dann öffnet sich wie früher ein Tab im Standardbrowser.
+- Beenden über den Knopf "Quit" oben rechts in OnTheSpot: Konsolenfenster und OnTheSpot-Fenster schließen sich beide. Auch das Schließen des Konsolenfensters beendet OnTheSpot samt Fenster.
+
+Warum eine Ordner-Version?
+- Die Einzeldatei OnTheSpot.exe entpackt sich bei jedem Start erst in einen temporären Ordner, und Windows Defender prüft dabei jedes Mal rund 100 MB.
+- Die Ordner-Version startet direkt und wird von Defender nur einmal geprüft. Funktion und Einstellungen sind identisch.
+
+Optional: Windows Defender und der Musikordner
+- Defender prüft jede neu geschriebene Musikdatei. Bei vielen großen Dateien (FLAC/AIFF) kostet das Zeit.
+- Wer möchte, kann den Musikordner von der Echtzeitprüfung ausnehmen. Das verringert den Schutz für diesen Ordner, deshalb nur, wenn du das bewusst willst.
+- So geht es: Windows-Sicherheit > Viren- & Bedrohungsschutz > Einstellungen verwalten > Ausschlüsse hinzufügen oder entfernen > Ordner > deinen Musikordner wählen (standardmäßig Musik\OnTheSpot).
+
+Online-Update (ab 2.5.0)
+- Diagnostics > "OnTheSpot-B0NK3RS-Build updates": "Check for updates" sucht im GitHub-Repository B0NK3RSx86/OnTheSpot-B0NK3RS-Build nach einer neuen Version (automatisch auch kurz nach dem Start, höchstens alle paar Stunden; abschaltbar unter Settings > General & Workers).
+- "Download & install" lädt die passende Zip mit Fortschrittsanzeige herunter, prüft sie (Größe und Prüfsumme) und installiert sie dann genauso wie "Update from file" – mit Statusfenster, Neustart und Sicherung der bisherigen Version.
+
+Update aus einer Datei (ab 2.2.0)
+- In OnTheSpot unter Diagnostics > "Update from file…" die Zip der neuen Version wählen, ohne sie zu entpacken (für diese Ordner-Version: OnTheSpot-B0NK3RS-Build-x.y.z-Windows-Ordner.zip).
+- OnTheSpot zeigt den Fortschritt (Dateien entpacken, beenden, tauschen, neu starten), schließt sich, tauscht die Programmdateien aus und startet neu. Das kann bei der Ordner-Version ein bis zwei Minuten dauern, weil Windows Defender jede neue Datei prüft. Die Seite lädt sich danach selbst neu.
+- Beim Tauschen öffnet sich ein kleines Fenster "OnTheSpot update", das jeden Schritt anzeigt (warten, Sicherung, installieren, starten). Bitte nicht schließen – es schließt sich von selbst, sobald OnTheSpot wieder läuft. Geht etwas schief, legt es die bisherige Version zurück und bleibt mit einer Meldung offen.
+- Wichtig: Ein Update läuft immer mit dem Update-Verfahren der Version, die gerade läuft. Wer noch 2.3.0, 2.3.1 oder die erste 2.3.2 (vom 30.11.2026) nutzt, installiert 2.5.0 einmal von Hand (OnTheSpot beenden, Zip entpacken, Programmdateien ersetzen); ab der 2.3.2 vom 01.12.2026 klappt das Update aus der Zip. Das Online-Update gibt es ab 2.5.0.
+- Klappt etwas nicht, steht der Grund in einem roten Kasten; "Show update log" zeigt das Protokoll. Die bisherige Version wird als Sicherung aufbewahrt und lässt sich dort mit "Restore previous version" zurückholen.
+
+Sicherung und Umzug auf einen anderen Rechner (ab 2.4.0)
+- Diagnostics > "Backup & Restore": "Export settings" speichert die Einstellungen und Download-Profile, "Export backup" zusätzlich die Download-Statistik. "Import settings" / "Import backup" liest eine solche Datei wieder ein.
+- Die Dateien funktionieren unter Windows und macOS. Ordner, die es auf dem anderen Rechner nicht gibt (z. B. C:\… auf dem Mac), behalten dort ihren bisherigen Wert; die Meldung nach dem Import nennt sie.
+- Mit dem Häkchen "Include login data (password protected)" kommen auch die Konten mit – verschlüsselt mit einem Passwort, das du beim Export wählst (mindestens 10 Zeichen). Datei sicher aufbewahren, das Passwort lässt sich nicht wiederherstellen. Manche Dienste verlangen auf einem anderen Rechner trotzdem eine neue Anmeldung.
+
+Einstellungen, Konten, Queue und History liegen unter %APPDATA%\onthespot und bleiben bei einem Update erhalten.

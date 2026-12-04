@@ -1,0 +1,33 @@
+/* Modified for OnTheSpot-B0NK3RS-Build by B0NK3RS (2026). Changes: see docs/CHANGELOG.md */
+@layer base, reset, astryx-base, astryx-theme, utilities;
+
+@import "@astryxdesign/core/reset.css";
+@import "@astryxdesign/core/astryx.css";
+@import "@astryxdesign/theme-neutral/theme.css";
+@import "@astryxdesign/theme-stone/theme.css";
+@import "@astryxdesign/theme-gothic/theme.css";
+@import "tailwindcss";
+
+/* Follow the app's own light/dark switch instead of the OS setting. */
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+
+/* OnTheSpot-B0NK3RS-Build: blue brand colours (the logo's gradient) instead of
+   the original green. Status colours (green = good, red = problem) stay. */
+@theme {
+  --color-brand-50: #eff8ff;
+  --color-brand-100: #dbeefe;
+  --color-brand-200: #bfe3fe;
+  --color-brand-300: #93d0fd;
+  --color-brand-400: #38bdf8;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+  --color-brand-800: #1e40af;
+  --color-brand-900: #1e3a8a;
+  --color-brand-950: #172554;
+}
+
+@utility bg-brand-gradient {
+  background-image: linear-gradient(90deg, #a5f3fc 0%, #38bdf8 30%, #2563eb 65%, #1e3a8a 100%);
+}

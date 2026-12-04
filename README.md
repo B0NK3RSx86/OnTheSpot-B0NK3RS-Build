@@ -30,9 +30,7 @@ Ready-to-run packages are available on the [Releases](../../releases) page. Each
 
 ## Source code
 
-Every release includes the complete source code of that build as `OnTheSpot-B0NK3RS-Build-<version>-source.zip` (including the build scripts), so each program version can be traced back to its exact source.
-
-The files in this branch are the state of the original repository at the time of the fork; the changes of this build are in the source code archives of the releases.
+The complete source code of the current build is in this repository (`api/` backend, `ui/` web interface, `build/` launchers and build scripts; see `build/README-build.md`). Every release also includes the source code of that build as `OnTheSpot-B0NK3RS-Build-<version>-source.zip`, so each program version can be traced back to its exact source.
 
 ## License
 
