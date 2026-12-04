@@ -3,6 +3,13 @@
 set -e
 V=2.5.0; T=2.5.9; N=OnTheSpot-B0NK3RS-Build
 SRC=/home/claude/src/onthespot-2.0.3
+# Every folder must be enterable and every file readable for all users, otherwise
+# macOS cannot load the app code (2.5.0: folders with mode 0600 -> "No module named onthespot.main").
+for D in /root/macbuild /root/macarm /root/build/dist/OnTheSpot; do
+  find "$D" -type d -exec chmod u+rwx,go+rx {} +
+  BAD=$(find "$D" \( -type d ! -perm -755 \) -o \( -type f ! -perm -444 \) | head -1)
+  [ -z "$BAD" ] || { echo "Permission problem: $BAD"; exit 1; }
+done
 Z=/home/claude/wtest/zips; rm -rf $Z; mkdir -p $Z/ordner $Z/one $Z/t9o $Z/t9e
 cp -r /root/build/dist/OnTheSpot $Z/ordner/OnTheSpot
 cp /root/build/Windows-Hinweise.txt $Z/ordner/OnTheSpot/

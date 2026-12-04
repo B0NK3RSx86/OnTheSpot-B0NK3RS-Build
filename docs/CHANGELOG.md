@@ -16,7 +16,8 @@ Unter Windows prüfen: `certutil -hashfile Datei SHA256` · am Mac: `shasum -a 2
 
 | # | Datum | Version | Inhalt | Dateien und SHA-256 |
 |---|---|---|---|---|
-| 20 | 04.12.2026 | **2.5.0** OnTheSpot-B0NK3RS-Build (aktuell) | Online-Update aus dem eigenen GitHub-Repository, Anzeige der Original-Version mit Download-Knopf, neues blaues Logo und Farbschema, „B0NK3RS Build“ neben der Versionsnummer, Tidal-Anmeldung korrigiert, Lizenzdateien in jedem Paket | Windows-Ordner-Zip `5452f70a6c1e76f78fb8aadc2fde5ef6a1abab43d361e4eff9e3e5e8f136a997` · Windows-Zip `433e8b541de7748f6808ad2545492135979790d4f0626655188e34ef33d68f42` · Exe `f227af21bd7feeed3ac2dc9540d1946dda4c11f020b668a2fc4c2942545b023e` · Mac-Intel-Zip `1b1546abb9689aaede4c5528be690bb9d9a7317865adc30b2b535fe3610d9ef8` · Mac-Apple-Silicon-Zip `bbae6ab1b34cc350aa719b89921f80365d257d07177d3ffb60e9104291153bb0` · latest.json `36f021b0e70d7e942dc20e89484374d691eca56c593d935e5acd4be2761f2593` |
+| 21 | 04.12.2026 | **2.5.0** Mac-Nachlieferung (aktuell, Windows-Zips unverändert aus Build 20) | Mac: App startete nicht („No module named 'onthespot.main'“), Zugriffsrechte der Programmordner korrigiert; Versionsnummer bleibt 2.5.0 (auf Wunsch) | Mac-Intel-Zip `8277c4c6caa0effc6611fec677cfccc80bc2423d03cec063b5e9fedc2d9f8e3e` · Mac-Apple-Silicon-Zip `5dde6ad0b8673ce79298a9a3a43abb25a68f494ed5d38718f726b78c5e5f6d48` · Quellcode-Zip `c1f6d8a68c6378db4be39e24cd027e15cec0b897b6aa8661905eb4928bb21599` · latest.json `611ca0ab932aa6bc7fa8aa12ce412db2ce17c48f91f588cc6f7403571fb43b06` · Windows-Ordner-Zip `5452f70a6c1e76f78fb8aadc2fde5ef6a1abab43d361e4eff9e3e5e8f136a997` und Windows-Zip `433e8b541de7748f6808ad2545492135979790d4f0626655188e34ef33d68f42` wie Build 20 |
+| 20 | 04.12.2026 | **2.5.0** OnTheSpot-B0NK3RS-Build (Mac-Zips fehlerhaft, ersetzt durch Build 21) | Online-Update aus dem eigenen GitHub-Repository, Anzeige der Original-Version mit Download-Knopf, neues blaues Logo und Farbschema, „B0NK3RS Build“ neben der Versionsnummer, Tidal-Anmeldung korrigiert, Lizenzdateien in jedem Paket | Windows-Ordner-Zip `5452f70a6c1e76f78fb8aadc2fde5ef6a1abab43d361e4eff9e3e5e8f136a997` · Windows-Zip `433e8b541de7748f6808ad2545492135979790d4f0626655188e34ef33d68f42` · Exe `f227af21bd7feeed3ac2dc9540d1946dda4c11f020b668a2fc4c2942545b023e` · Mac-Intel-Zip `1b1546abb9689aaede4c5528be690bb9d9a7317865adc30b2b535fe3610d9ef8` · Mac-Apple-Silicon-Zip `bbae6ab1b34cc350aa719b89921f80365d257d07177d3ffb60e9104291153bb0` · latest.json `36f021b0e70d7e942dc20e89484374d691eca56c593d935e5acd4be2761f2593` · Quellcode-Zip `10646151782c0c43688cd2eda00e44ca08284b9f834d2b03160090f6311983ee` |
 | 19 | 01.12.2026 | **2.4.0** | Backup & Restore unter Diagnostics: Einstellungen/Sicherung exportieren und importieren, Windows ↔ macOS, Anmeldedaten optional passwortgeschützt; Crunchyroll-Anmeldung; Oberfläche aufgeräumt | Windows-Ordner-Zip `cebf30ee6922d29f0aea6b1e017535e93687e0fa4858818646de0a942dee11cf` · Windows-Zip `3afb5746e070a3570691afcd10b1c2d598fee6e13c91108f2079eb4c93a2a735` · Exe `d5b64cc4d5424257ba00564bb1ead8ac1a4429982a1aace4e0afb3da45ecd130` · Mac-Intel-Zip `516587e630b0828e3ca6c8d676277d01b9783f5c8e76d74076f3012f83e5f66f` · Mac-Apple-Silicon-Zip `277fe3262f1b6ee2f71ab56bece4484315377ef1c8a30076e22e59aa87414476` · Quellcode-Zip `7b60fc363570dea6b4eecb9beffcc3cf66630c17f88d782d0fd3315d88cf8ba0` |
 | 18 | 01.12.2026 | **2.3.2** Sicherheitsprüfung | Schutz gegen Fernsteuerung durch fremde Webseiten, Export-Fehler behoben, toter Code entfernt; Versionsnummer bleibt 2.3.2 | Windows-Ordner-Zip `86c52733c2acb1bf93f221e41ee4c005841944c62f7db50e3516e6487362fc81` · Windows-Zip `183c932148466a99d190131b5136156b778407585b19f3b5ce5a70b54ed1224d` · Exe `0d5ac1867fed4188930a1bada409d194ff27071313ff8c2fd049678cc45cf488` · Mac-Intel-Zip `11d248fc0f4ffcd9cc496f894415b2e81a704cf862c508dd69a24d7e8d544e9f` · Mac-Apple-Silicon-Zip `12a5e4b1377b2e14605d317f30c9e05f4d153cc901c5c467e8756e087c2d9132` · Quellcode-Zip `56d51e96170e751de6e04fa53f54dd2e27ef2db1d40d615b566299d73b155d8f` |
 | 17 | 01.12.2026 | **2.3.2** Windows-Nachlieferung | Nur Windows: Update aus Zip mit eigenem Statusfenster „OnTheSpot update“, ohne Programmkopie, schneller; Versionsnummer bleibt 2.3.2 | Windows-Ordner-Zip `34e73cd41c415dabc20952ecc80ad3c53e5a9e9b21f5db8815e323b48851eaa9` · Windows-Zip `265d4a95d2cd5cc17cf223447c481220b52a744419e7df477341f48890b1733c` · Exe `d9628e29676d6f0966e66f9fccf8dfb511b736a54185dd0342e1b3bb9bddb990` · Quellcode-Zip `35cdfce9a238cf183e2be10cc910d31f21224b927bbadc1ff14a4f5647ba5054` (Mac-Zips unverändert aus Build 16) |
@@ -37,6 +38,27 @@ Unter Windows prüfen: `certutil -hashfile Datei SHA256` · am Mac: `shasum -a 2
 | 3 | 03.11.2026 | 2.0.3 | Suchliste, Queue, Geschwindigkeit, Konten | Exe `efeeafb09e739582242cd42906b94abe7430103ff075855d3e250b16dd16a40c` |
 | 2 | 03.11.2026 | 2.0.3 | Such-Dashboard | Exe `cc9e84d61d89e9024c7b97e7e59055cf3d6bfa141fd95fe098b314517baee80a` |
 | 1 | 03.11.2026 | 2.0.3 (zeigte „v2.0.2 Beta 4“) | Erste Windows-Exe aus dem Quellcode | Exe `81d346164516dc562fe50afbad55f4127942ccad517f20a60578c5e664886765` |
+
+---
+
+## 2.5.0 – Mac-Nachlieferung – 04.12.2026
+
+Nur die Mac-Versionen wurden neu gepackt; die Versionsnummer bleibt auf Wunsch 2.5.0. Die Windows-Zips sind unverändert.
+
+### Behoben
+- **Mac: OnTheSpot startete nicht.** Im Terminal stand „ModuleNotFoundError: No module named 'onthespot.main'“.
+  - Ursache: Beim Neuaufbau der Build-Umgebung hatten die Ordner mit dem Programmcode (`onthespot`, `onthespot/api`, `onthespot/resources` …) nur Lese- und Schreibrechte für den Besitzer, aber nicht das Recht, sie zu öffnen. In der Build-Umgebung fiel das nicht auf, weil dort als Administrator gearbeitet wird. macOS konnte die Programmdateien darin deshalb nicht laden.
+  - Unter Windows spielen diese Rechte keine Rolle; die Windows-Versionen waren nicht betroffen.
+  - Die Rechte sind jetzt wie bei 2.4.0. Das Zip-Skript prüft künftig vor dem Packen, dass jeder Ordner geöffnet und jede Datei gelesen werden kann, und bricht sonst ab.
+- Die Quellcode-Zip hatte dieselben falschen Ordnerrechte und ist neu gepackt. Inhaltlich ist sie bis auf die neue Prüfung im Zip-Skript gleich.
+
+### Wichtig
+- Im GitHub-Release v2.5.0 müssen die beiden Mac-Zips, die Quellcode-Zip und `latest.json` ersetzt werden; `latest.json` enthält die neuen Prüfsummen der Mac-Zips. Die Windows-Zips bleiben.
+
+### Getestet
+- Den Fehler mit der fehlerhaften Zip als normaler Benutzer nachgestellt (gleiche Meldung), mit der neuen Zip behoben: alle Programmmodule werden gefunden.
+- Alle Zugriffsrechte in beiden Mac-Zips mit den funktionierenden 2.4.0-Zips verglichen: keine Unterschiede.
+- Auf einem echten Mac noch nicht getestet.
 
 ---
 
@@ -102,7 +124,7 @@ Erste Version unter dem Namen **OnTheSpot-B0NK3RS-Build**, einem Fork von `ots-d
   - Fremde Adressen werden beim Öffnen abgelehnt.
   - Update aus Zip 2.5.0 → Testversion 2.5.9 funktioniert für die Ordner-Version und die Einzeldatei. Die Einzeldatei heißt danach `OnTheSpot-B0NK3RS-Build-2.5.9.exe`.
 - Die Abfrage der Original-Releases ließ sich in der Build-Umgebung nicht live testen (GitHub-API dort gesperrt). Die Auswahl der höchsten Version ist mit Tests abgedeckt.
-- Mac-Bundles: Prüfungen der Programmdateien bestanden (alle 264 arm64-Dateien signiert).
+- Mac-Bundles: Prüfungen der Programmdateien bestanden (alle 264 arm64-Dateien signiert). Die falschen Ordnerrechte hat diese Prüfung nicht erkannt (siehe Mac-Nachlieferung).
 - Auf echter Hardware noch nicht getestet.
 
 ---
