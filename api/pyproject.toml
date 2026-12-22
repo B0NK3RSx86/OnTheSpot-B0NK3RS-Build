@@ -21,7 +21,7 @@ dependencies = [
 ]
 
 [tool.uv.sources]
-librespot = { git = "https://github.com/ots-downloader/librespot-python.git" }
+librespot = { git = "https://github.com/ots-downloader/librespot-python.git", rev = "a4229a5c9dcaa0e13baa7484d34be83e5046cfa7" }
 [tool.fastapi]
 entrypoint = "src.onthespot.main:app"
 

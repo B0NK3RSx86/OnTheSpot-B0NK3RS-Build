@@ -1,4 +1,4 @@
-OnTheSpot-B0NK3RS-Build 2.5.1 für Windows – Ordner-Version
+OnTheSpot-B0NK3RS-Build 2.5.2 für Windows – Ordner-Version
 ==========================================================
 Geänderte Fassung von OnTheSpot (https://github.com/ots-downloader/onthespot), Lizenz GPL-2.0 (siehe LICENSE). Downloads und Updates: https://github.com/B0NK3RSx86/OnTheSpot-B0NK3RS-Build
 

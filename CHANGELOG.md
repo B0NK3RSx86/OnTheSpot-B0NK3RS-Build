@@ -1,6 +1,6 @@
 # OnTheSpot-B0NK3RS-Build (angepasste Version von OnTheSpot) – Changelog
 
-Alle Arbeiten vom 3. November bis 4. Dezember 2026 auf einen Blick. Ab 2.5.0 heißt das Projekt **OnTheSpot-B0NK3RS-Build** (Fork von `ots-downloader/onthespot`, GitHub: `B0NK3RSx86/OnTheSpot-B0NK3RS-Build`). Grundlage war der Quellcode `onthespot-2.0.3.zip` (OnTheSpot 2.0.3, Web-App mit FastAPI-Backend und React-Oberfläche).
+Alle Arbeiten vom 3. November bis 22. Dezember 2026 auf einen Blick. Ab 2.5.0 heißt das Projekt **OnTheSpot-B0NK3RS-Build** (Fork von `ots-downloader/onthespot`, GitHub: `B0NK3RSx86/OnTheSpot-B0NK3RS-Build`). Grundlage war der Quellcode `onthespot-2.0.3.zip` (OnTheSpot 2.0.3, Web-App mit FastAPI-Backend und React-Oberfläche).
 
 Neueste Version zuerst. „Behoben“ bedeutet Fehler, die schon im Original-Quellcode steckten.
 
@@ -16,7 +16,8 @@ Unter Windows prüfen: `certutil -hashfile Datei SHA256` · am Mac: `shasum -a 2
 
 | # | Datum | Version | Inhalt | Dateien und SHA-256 |
 |---|---|---|---|---|
-| 22 | 04.12.2026 | **2.5.1** (aktuell) | Neues Logo erscheint nach dem Update sofort im App-Fenster und Browser-Tab (altes Logo blieb im Zwischenspeicher); Mac-Anleitung: Programmsymbol in Finder/Dock auffrischen | Windows-Ordner-Zip `92d1a795fc6e77e5935d4012f804f611922536b513c8c48d92690bc933f5d9c3` · Windows-Zip `829c81fe722047654b34d724739351af7a7c27d3f67354446b33fe5b6898ba68` · Exe `953af4466935d6dd99571eb187b1274aa4b3fc26add918da83c1e0a9c107a6cb` · Mac-Intel-Zip `f9cd79a7353c37e05303300fb4056d003e573a7acb6e6b320e09da09df8bd7b2` · Mac-Apple-Silicon-Zip `f0f7a0d89ecca6dfc522cee91b34c16d1ee00da2fce2a26d3f7b2930039736a5` · latest.json `75a65fb862c879ea9b5d47b4b7b6c6a0b42da8fda43e06375c2c0d4474eae249` · Quellcode-Zip `a4b6448ec90a3ec881ec95a02bbe22d8c04afe1d7b4190a7b30704d3cb62a24f` |
+| 23 | 22.12.2026 | **2.5.2** (aktuell) | Windows: Spotify-Downloads funktionieren wieder (falsche Spotify-Bibliothek in den Windows-Builds 2.5.0/2.5.1); Mac nur Versionsnummer | Windows-Ordner-Zip `fcd5d97a224e35e5dc6e469ab009ab3f052e9966bcda679f31e3aecdc441194e` · Windows-Zip `5bc3f3869aef1e47e9f81114be70b4562132b305654a2a6384d535f3594383e0` · Exe `5c358e4fe28ea78c5c38716230790f4e3423202ce7f533e82b10fc5369137900` · Mac-Intel-Zip `31489a024ee9a8de3ea1a097c8027f13122313600ef799f93edfe5f95076ac7f` · Mac-Apple-Silicon-Zip `c193f573a870ace90ce3a3915edbbdc5aaa50578b3a6d0eaf5450fb7f1d5ba4c` · latest.json `3b6fe89a2606701aa4d04de7624b83269faba485977259b34280a6edc22271ab` · Quellcode-Zip `f7e91c77f6cdabb5a66c79bdd57a4b78401af2b193e7cf1e7ad00a0ae23e9ed3` |
+| 22 | 04.12.2026 | **2.5.1** | Neues Logo erscheint nach dem Update sofort im App-Fenster und Browser-Tab (altes Logo blieb im Zwischenspeicher); Mac-Anleitung: Programmsymbol in Finder/Dock auffrischen | Windows-Ordner-Zip `92d1a795fc6e77e5935d4012f804f611922536b513c8c48d92690bc933f5d9c3` · Windows-Zip `829c81fe722047654b34d724739351af7a7c27d3f67354446b33fe5b6898ba68` · Exe `953af4466935d6dd99571eb187b1274aa4b3fc26add918da83c1e0a9c107a6cb` · Mac-Intel-Zip `f9cd79a7353c37e05303300fb4056d003e573a7acb6e6b320e09da09df8bd7b2` · Mac-Apple-Silicon-Zip `f0f7a0d89ecca6dfc522cee91b34c16d1ee00da2fce2a26d3f7b2930039736a5` · latest.json `75a65fb862c879ea9b5d47b4b7b6c6a0b42da8fda43e06375c2c0d4474eae249` · Quellcode-Zip `a4b6448ec90a3ec881ec95a02bbe22d8c04afe1d7b4190a7b30704d3cb62a24f` |
 | 21 | 04.12.2026 | **2.5.0** Mac-Nachlieferung (Windows-Zips unverändert aus Build 20) | Mac: App startete nicht („No module named 'onthespot.main'“), Zugriffsrechte der Programmordner korrigiert; Versionsnummer bleibt 2.5.0 (auf Wunsch) | Mac-Intel-Zip `8277c4c6caa0effc6611fec677cfccc80bc2423d03cec063b5e9fedc2d9f8e3e` · Mac-Apple-Silicon-Zip `5dde6ad0b8673ce79298a9a3a43abb25a68f494ed5d38718f726b78c5e5f6d48` · Quellcode-Zip `c1f6d8a68c6378db4be39e24cd027e15cec0b897b6aa8661905eb4928bb21599` · latest.json `611ca0ab932aa6bc7fa8aa12ce412db2ce17c48f91f588cc6f7403571fb43b06` · Windows-Ordner-Zip `5452f70a6c1e76f78fb8aadc2fde5ef6a1abab43d361e4eff9e3e5e8f136a997` und Windows-Zip `433e8b541de7748f6808ad2545492135979790d4f0626655188e34ef33d68f42` wie Build 20 |
 | 20 | 04.12.2026 | **2.5.0** OnTheSpot-B0NK3RS-Build (Mac-Zips fehlerhaft, ersetzt durch Build 21) | Online-Update aus dem eigenen GitHub-Repository, Anzeige der Original-Version mit Download-Knopf, neues blaues Logo und Farbschema, „B0NK3RS Build“ neben der Versionsnummer, Tidal-Anmeldung korrigiert, Lizenzdateien in jedem Paket | Windows-Ordner-Zip `5452f70a6c1e76f78fb8aadc2fde5ef6a1abab43d361e4eff9e3e5e8f136a997` · Windows-Zip `433e8b541de7748f6808ad2545492135979790d4f0626655188e34ef33d68f42` · Exe `f227af21bd7feeed3ac2dc9540d1946dda4c11f020b668a2fc4c2942545b023e` · Mac-Intel-Zip `1b1546abb9689aaede4c5528be690bb9d9a7317865adc30b2b535fe3610d9ef8` · Mac-Apple-Silicon-Zip `bbae6ab1b34cc350aa719b89921f80365d257d07177d3ffb60e9104291153bb0` · latest.json `36f021b0e70d7e942dc20e89484374d691eca56c593d935e5acd4be2761f2593` · Quellcode-Zip `10646151782c0c43688cd2eda00e44ca08284b9f834d2b03160090f6311983ee` |
 | 19 | 01.12.2026 | **2.4.0** | Backup & Restore unter Diagnostics: Einstellungen/Sicherung exportieren und importieren, Windows ↔ macOS, Anmeldedaten optional passwortgeschützt; Crunchyroll-Anmeldung; Oberfläche aufgeräumt | Windows-Ordner-Zip `cebf30ee6922d29f0aea6b1e017535e93687e0fa4858818646de0a942dee11cf` · Windows-Zip `3afb5746e070a3570691afcd10b1c2d598fee6e13c91108f2079eb4c93a2a735` · Exe `d5b64cc4d5424257ba00564bb1ead8ac1a4429982a1aace4e0afb3da45ecd130` · Mac-Intel-Zip `516587e630b0828e3ca6c8d676277d01b9783f5c8e76d74076f3012f83e5f66f` · Mac-Apple-Silicon-Zip `277fe3262f1b6ee2f71ab56bece4484315377ef1c8a30076e22e59aa87414476` · Quellcode-Zip `7b60fc363570dea6b4eecb9beffcc3cf66630c17f88d782d0fd3315d88cf8ba0` |
@@ -39,6 +40,30 @@ Unter Windows prüfen: `certutil -hashfile Datei SHA256` · am Mac: `shasum -a 2
 | 3 | 03.11.2026 | 2.0.3 | Suchliste, Queue, Geschwindigkeit, Konten | Exe `efeeafb09e739582242cd42906b94abe7430103ff075855d3e250b16dd16a40c` |
 | 2 | 03.11.2026 | 2.0.3 | Such-Dashboard | Exe `cc9e84d61d89e9024c7b97e7e59055cf3d6bfa141fd95fe098b314517baee80a` |
 | 1 | 03.11.2026 | 2.0.3 (zeigte „v2.0.2 Beta 4“) | Erste Windows-Exe aus dem Quellcode | Exe `81d346164516dc562fe50afbad55f4127942ccad517f20a60578c5e664886765` |
+
+---
+
+## 2.5.2 – 22.12.2026
+
+Korrektur, daher 2.5.2. Betrifft nur Windows; die Mac-Versionen haben nur die neue Versionsnummer.
+
+### Behoben (Windows)
+- **Spotify-Downloads schlugen unter Windows fehl** (gemeldet am 22.12.: Konto hinzufügen und Suche funktionieren, Download „Failed“). Am Mac lief alles.
+  - Ursache: mein Fehler beim Neuaufbau der Build-Umgebung für 2.5.0. OnTheSpot braucht die Spotify-Bibliothek `librespot` in der angepassten Fassung des OnTheSpot-Projekts (ots-downloader/librespot-python). Beim Neuaufbau wurde stattdessen das gleichnamige, ältere Paket aus dem allgemeinen Python-Paketverzeichnis installiert; beide tragen die Versionsnummer 0.0.10.
+  - Dem älteren Paket fehlen unter anderem Korrekturen für das vollständige Lesen der verschlüsselten Spotify-Verbindung und für gespeicherte Zugangsdaten. Betroffen waren die Windows-Versionen 2.5.0 und 2.5.1. Die Mac-Versionen nutzen weiter die Bibliotheken von 2.4.0 und waren nicht betroffen.
+  - Jetzt ist wieder die angepasste Fassung enthalten, Datei für Datei identisch mit 2.4.0. Die genaue Fassung ist im Quellcode festgeschrieben, und das Build-Skript bricht ab, wenn eine andere installiert ist.
+- **Zertifikatsliste:** Beim Prüfen ist mir aufgefallen, dass die Liste der vertrauenswürdigen Zertifikate (certifi) in der Build-Umgebung verändert worden war. Vier Einträge waren anders als im offiziellen Paket. Eine ausgelieferte Version war davon nicht betroffen; der Fehler hätte erst 2.5.2 erreicht. Die Liste ist wieder die offizielle, und das Build-Skript prüft sie künftig.
+
+### Noch offen
+- Spotify-Downloads unter Windows mit 2.5.2 und echtem Konto prüfen.
+- Windows: „OnTheSpot“ erscheint bei einem Nutzer nicht in der Geräteliste der Spotify-App (Ursache am PC vermutet).
+- Unter Windows erscheint „OnTheSpot“ bei einem Nutzer nicht in der Geräteliste der Spotify-App, beim Hinzufügen eines Kontos, bei einem anderen schon. Der Code dafür ist unverändert aus dem Original und am Mac und beim zweiten Windows-PC funktioniert er. Das spricht für eine Ursache am betroffenen PC (Firewall, Netzwerkprofil, Spotify-App auf demselben PC).
+
+### Getestet
+- Alle Programmbibliotheken der Windows-Ordner-Version mit 2.4.0 verglichen: Spotify-Bibliothek identisch, Zertifikatsliste identisch mit dem offiziellen Paket.
+- Windows-Emulation: Update von 2.5.1 auf 2.5.2 über „Update from file“.
+- Keine neuen Testfehler.
+- Spotify-Downloads lassen sich hier nicht testen (kein Konto); bitte mit echtem Konto prüfen.
 
 ---
 

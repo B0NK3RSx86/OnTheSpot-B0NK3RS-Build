@@ -6,3 +6,5 @@
 - `logo-onthespot-b0nk3rs-build.svg` / `logo_make.py` – the logo and the script that drew it.
 
 UI: `cd ui && npm ci && npm run build`. Tests: `cd api && python -m pytest tests`.
+
+Note: `librespot` must be the ots-downloader fork pinned in `api/pyproject.toml` (commit a4229a5), not the PyPI package of the same name and version. `windows/winbuild.sh` refuses to build otherwise and also checks that certifi's CA bundle is unmodified.

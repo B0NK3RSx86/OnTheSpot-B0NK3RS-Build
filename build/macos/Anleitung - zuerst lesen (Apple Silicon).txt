@@ -1,4 +1,4 @@
-OnTheSpot-B0NK3RS-Build 2.5.1 für macOS (Apple Silicon: M1, M2, M3, M4 …, ab macOS 12)
+OnTheSpot-B0NK3RS-Build 2.5.2 für macOS (Apple Silicon: M1, M2, M3, M4 …, ab macOS 12)
 =========================================================================
 Geänderte Fassung von OnTheSpot (github.com/ots-downloader/onthespot),
 Lizenz GPL-2.0 (siehe LICENSE). Downloads und Updates:
@@ -6,7 +6,7 @@ https://github.com/B0NK3RSx86/OnTheSpot-B0NK3RS-Build
 
 
 Diese Version ist für Macs mit Apple-Chip. Für Macs mit Intel-CPU gibt es
-OnTheSpot-B0NK3RS-Build-2.5.1-macOS-Intel.zip. Welcher Chip drin ist, steht unter
+OnTheSpot-B0NK3RS-Build-2.5.2-macOS-Intel.zip. Welcher Chip drin ist, steht unter
 Apfel-Menü > Über diesen Mac ("Chip: Apple M…" oder "Prozessor: Intel").
 
 1. "OnTheSpot.app" in den Ordner "Programme" ziehen.

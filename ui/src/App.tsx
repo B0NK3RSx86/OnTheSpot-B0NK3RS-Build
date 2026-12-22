@@ -158,7 +158,7 @@ export default function App() {
   const [isSearching, setIsSearching] = useState(false);
   const [downloadsPaused, setDownloadsPaused] = useState(false);
   const [serverStatus, setServerStatus] = useState<"online" | "offline">("online");
-  const [serverVersion, setServerVersion] = useState("v2.5.1");
+  const [serverVersion, setServerVersion] = useState("v2.5.2");
 
   // Load initial data
   useEffect(() => {
